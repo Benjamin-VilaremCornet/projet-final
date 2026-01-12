@@ -1,0 +1,501 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden; /* This forces the browser to cut off any horizontal overflow */
+    margin: 0;
+    padding: 0;
+}
+/*start of homepage*/
+
+.homepage{
+    background-image: url("https://lunchly.com/cdn/shop/files/Homepage_Main_Banner_Desktop_EvergreenV3_2000x.png?v=1751461055");
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center;
+    height:auto;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 3em;
+}
+.homepage h1{
+    font-family: Gatur, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    color: white;
+    font-size: 4em;
+    font-weight: bold;
+    border: #000000;
+    border-width: 5px;
+    text-shadow: 0.5px 0.5px #000000, 1px 1px #000000, 1.5px 1.5px #000000, 2px 2px #000000, 2.5px 2.5px #000000, 3px 3px #000000, 3.5px 3.5px #000000, 4px 4px #000000, 4.5px 4.5px #000000, 5px 5px #000000, 5.5px 5.5px #000000, 6px 6px #000000, 6.5px 6.5px #000000, 7px 7px #000000, 7.5px 7.5px #000000, 8px 8px #000000, 8.5px 8.5px #000000, 9px 9px #000000, 9.5px 9.5px #000000, 10px 10px #000000;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #000000;
+    text-align: center;
+    margin-top:1em;
+}
+.homepage div{
+    margin-top: 30em;
+    align-self: center;
+}
+.homepage div img{
+    transform:scale(0.65);
+}
+.homepage div p{
+    text-transform: uppercase;
+    color:white;
+    text-align:center;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size:1.5em;
+    margin:1em;
+}
+.homepage div button{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;    
+}
+/*end of homepage*/
+
+/*start of About*/
+.about{
+    height:50vw;
+    background-color: #e61e2d;
+    display:flex;
+}
+.about button{
+    margin:0;
+    margin-top:2em;
+}
+.about-text h1{
+    font-family: Gatur, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    color: white;
+    font-size: 5em;
+    font-weight: bold;
+    border: #000000;
+    border-width: 5px;
+    text-shadow: 0.5px 0.5px #000000, 1px 1px #000000, 1.5px 1.5px #000000, 2px 2px #000000, 2.5px 2.5px #000000, 3px 3px #000000, 3.5px 3.5px #000000, 4px 4px #000000, 4.5px 4.5px #000000, 5px 5px #000000, 5.5px 5.5px #000000, 6px 6px #000000, 6.5px 6.5px #000000, 7px 7px #000000, 7.5px 7.5px #000000, 8px 8px #000000, 8.5px 8.5px #000000, 9px 9px #000000, 9.5px 9.5px #000000, 10px 10px #000000;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #000000;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.about-text{
+    width:50%;
+    height:30%;
+    margin:0;
+    margin-left: 5%;
+    margin-top:10%;
+
+}
+.about-text h5{
+    color:white;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size:1em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.about-img{
+    width:40%;
+    height:auto;
+    margin:0;
+    margin-left:auto;
+    align-content: center;
+    text-align: center;
+}
+.about-img img{
+    height:70%;
+    width:auto;
+    margin:0;
+}
+.about-img p{
+    text-transform: uppercase;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size:0.6em;
+    color:white;
+    letter-spacing: 0.7px;
+}
+@media screen and (max-width: 900px) {
+    .about button{
+        margin:0;
+        margin-top: 0.5em;
+    }
+    .about-text h5{
+        margin-top: 0em;
+        margin-bottom: 0em;
+    }
+    .about-text h1{
+        font-size: 3.5em;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .about-text h1{
+        font-size: 2.8em;
+        margin-top: 0;
+        padding: 0;
+    }
+    .about-text h5{
+        font-size: 0.75em;
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+    }
+    .about-text{
+        margin-top: 25px;
+        padding: 0;
+    }
+}
+
+/*end of About*/
+/*start of nocrumbs*/
+.nocrumbs{
+    padding:2em;
+    background-color: #32bce1;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    background-image: url("https://lunchly.com/cdn/shop/files/Homepage_Leave_No_Crumbs_Main_Banner_Desktop_EvergreenV1_2000x.svg?v=1726678493");
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height:475px;
+}
+
+.nocrumbs #leave-no-crumbs{
+    width:20vw;
+    height:20vw;
+    margin-top:auto;
+    margin-bottom:auto;
+}
+.nocrumbs #leave-no-crumbs-small{
+    display:none;
+    width:100%;
+    height:auto;
+}
+@media screen and (max-width: 650px) {
+    .nocrumbs{
+        background-image: none;
+        height:auto;
+    }
+    .nocrumbs #leave-no-crumbs{
+        display:none;
+    }
+    .nocrumbs #leave-no-crumbs-small{
+        display:block;
+    }
+
+}
+/*end of nocrumbs*/
+
+/*start of Slider*/
+
+.slider {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+}
+.slider .slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.slider-ticker{
+    position:absolute;
+    z-index: 2;
+    width:100%;
+    overflow:hidden;
+    height:4em;
+    background: transparent;
+    display: flex;
+    align-items: center;
+}
+
+.slider-ticker .ticker-track {
+    display: flex;
+    white-space: nowrap;
+    animation: ticker-scroll 20s linear infinite;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+.slider-ticker span {
+    font-family: Gatur, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    font-weight: 900;
+    color: white;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #000000;
+    font-size: 48px;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 0;
+    padding-left: 0.2em;
+}
+.slider-ticker span:first-child{
+    padding-left:0;
+}
+.ticker-text {
+    background-color: red;
+    overflow: hidden;
+    padding: 0;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+}
+.ticker-text .ticker-track {
+    display: flex;
+    white-space: nowrap;
+    animation: ticker-scroll 20s linear infinite;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+.ticker-text span {
+    font-weight: 700;
+    font-family: Gatur, "system_ui", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    font-size: 72px;
+    color: #ffffff;
+    z-index: 5;
+    text-transform: uppercase;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #000000;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 0;
+}
+.ticker-text strong {
+    color: black;
+}
+.ticker-container {
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.ticker-track {
+    display: flex;
+    animation: ticker-scroll 30s linear infinite;
+}
+.ticker-container img {
+        width: 300px;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        border: none;
+}
+@keyframes ticker-scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.slider .slide {
+    position:absolute;
+    overflow:hidden;
+    animation: slide 0.5s ease-in-out forwards;
+    visibility: hidden;
+    width:100%;
+    height:100vh;
+    display: flex;
+}
+.slider .slide:not(.active) {
+    visibility: visible;
+    animation: slide 0.5s ease-in-out forwards;
+    width:100vw;
+    height:100vh;
+}
+.slider .slide.active {
+    visibility: visible;
+    animation: slideMain 0.5s ease-in-out forwards;
+    width:100vw;
+    height:100vh;
+}
+@keyframes slideMain {
+  from {
+    transform: translateX(var(--start-pos));
+  }
+  to {
+    transform: translateX(var(--end-pos));}
+}
+@keyframes slide {
+  from {
+    transform: translateX(var(--start-pos2));
+  }
+  to {
+    transform: translateX(var(--end-pos2));
+  }
+}
+.slider .slide img{
+    width:100%;
+    height:100vh;
+    min-width: 100vw;
+    object-fit: cover;
+    object-position: center;
+}
+.slide-info{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    right:20vw;
+    top:30%;
+    position: absolute;
+}
+.slider .slide h1{
+    font-family: Gatur, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    color: white;
+    font-size: 4em;
+    font-weight: bold;
+    border: #000000;
+    border-width: 5px;
+    text-shadow: 0.5px 0.5px #000000, 1px 1px #000000, 1.5px 1.5px #000000, 2px 2px #000000, 2.5px 2.5px #000000, 3px 3px #000000, 3.5px 3.5px #000000, 4px 4px #000000, 4.5px 4.5px #000000, 5px 5px #000000, 5.5px 5.5px #000000, 6px 6px #000000, 6.5px 6.5px #000000, 7px 7px #000000, 7.5px 7.5px #000000, 8px 8px #000000, 8.5px 8.5px #000000, 9px 9px #000000, 9.5px 9.5px #000000, 10px 10px #000000;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #000000;
+    text-transform: uppercase;
+    text-align: center;
+}
+.slider .slide button{
+    padding-left: 1em;
+    padding-right: 1em;
+
+    display: block;
+}
+.slider .slide.active button:hover{
+    background-color: red;
+}
+.slider .prev, .next {
+    padding: 0;
+    position: absolute;
+    top: 50%;
+    margin: 1em;
+    margin-top: 0;
+    height: 1em;
+    width: 1em;
+    border: none;
+    font-size: 0.8em;
+    z-index: 10;
+    cursor: pointer;
+    background-color: rgba(0,0,0,0.85);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+    height: 50px !important;
+    width: 50px !important;
+}
+.slider .prev:hover, .slider .next:hover {
+    background-color: red !important;
+    color: #fff;
+}
+.prev {
+    left: 0;
+}
+.next {
+    right: 0; 
+}
+/*end of Slider*/
+/*start of lunchroom*/
+.lunchroom{
+    display:flex;
+    width:100%;
+    height:760px;
+    background-image: url('https://lunchly.com/cdn/shop/files/Homepage_Life_Of_The_Lunchroom_Main_Banner_Desktop_EvergreenV3_2000x.png?v=1751461208');
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat
+}
+.lunchroom h1{
+    width:40%;
+    margin-top:20%;
+    margin-left:10%;
+    font-family: Gatur, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    color: white;
+    font-size: 4em;
+    font-weight: bold;
+    border: #000000;
+    border-width: 5px;
+    text-shadow: 0.5px 0.5px #000000, 1px 1px #000000, 1.5px 1.5px #000000, 2px 2px #000000, 2.5px 2.5px #000000, 3px 3px #000000, 3.5px 3.5px #000000, 4px 4px #000000, 4.5px 4.5px #000000, 5px 5px #000000, 5.5px 5.5px #000000, 6px 6px #000000, 6.5px 6.5px #000000, 7px 7px #000000, 7.5px 7.5px #000000, 8px 8px #000000, 8.5px 8.5px #000000, 9px 9px #000000, 9.5px 9.5px #000000, 10px 10px #000000;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #000000;
+    text-transform: uppercase;
+}
+.lunchroom #lunchroom-img{
+    display:none;
+}
+@media screen and (max-width: 650px) {
+    .lunchroom #lunchroom-img{
+        display:block;
+
+        width:100%;
+        height:auto;
+    }
+    .lunchroom{
+        background-image: none;
+        width:100vw;
+        height:auto;
+        display:flex;
+    }
+    .lunchroom h1{
+        display:none;
+    }
+}
+/*end of lunchroom*/
+/*start of ticker*/
+.ticker-container {
+  overflow: hidden;
+  width: 100%;
+  display:flex;
+}
+.ticker-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 30s linear infinite;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-container img {
+  width: 300px;
+  height: auto;
+}
+.ticker-text{
+    background-color: red;
+    width:100%;
+    height:5em;
+    overflow: hidden;
+}
+.ticker-text p{
+    font-weight: 700;
+    left: 0;
+    font-family: Gatur, "system_ui", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    font-size: 5.5vw;
+    color: #ffffff;
+    z-index: 5;
+    text-transform: uppercase;
+    white-space: nowrap;
+    animation: ticker 5s linear infinite;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #000000;
+}
+.ticker-text strong{
+    color:black;
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-56.4%); }
+}
+/*end of ticker*/
+html{
+    max-width:100vw;
+}
